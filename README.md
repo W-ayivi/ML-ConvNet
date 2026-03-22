@@ -218,7 +218,7 @@ MIT License. See LICENSE for details.
 ## Contact
 
 Williams Ayivi — w.ayivi@std.uestc.edu.cn
-Xiaoling Zhang — xlzhang@uestc.edu.cn
+
 
 
 
